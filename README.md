@@ -1,0 +1,1 @@
+This Python program implements an Inventory Management System using a class. It allows the user to add, view, search, update, and delete products, with all records stored in a text file. The generate function creates a report showing the total number of products, total quantity, and overall stock value. It provides a menu-driven interface for smooth interaction.
